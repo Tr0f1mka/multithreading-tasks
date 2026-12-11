@@ -7,7 +7,7 @@
  * "рабочий поток увидел stop", "ИТОГ: OK".
  */
 public class StopFlag {
-
+ 
     static final long WORK_MS = 1000;
     static final long JOIN_MS = 2000;
 

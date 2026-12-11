@@ -24,7 +24,7 @@ public class PoolStarvation {
     }
 
     static boolean nested() throws Exception {
-        ExecutorService pool = Executors.newFixedThreadPool(4);
+        ForkJoinPool pool = new ForkJoinPool(1);
         try {
             Future<Integer> outer = pool.submit(() -> {
                 Future<Integer> inner = pool.submit(() -> 42);
